@@ -3,9 +3,13 @@
 <plist version="1.0">
 <dict>
     <key>CFBundleIdentifier</key>
-    <string>com.local.Warp</string>
+    <string>com.0xbrdn.Warp</string>
     <key>CFBundleName</key>
     <string>Warp</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
     <key>LSUIElement</key>
     <true/>
 </dict>
